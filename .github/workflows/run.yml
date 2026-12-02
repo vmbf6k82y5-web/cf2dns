@@ -5,9 +5,8 @@ on:
     branches:
       - main
   schedule:
-    - cron: '*/16 * * * *'
+      - cron: '7,27,47 * * * *'
   workflow_dispatch:
-
 jobs:
   build:
     runs-on: ubuntu-latest
